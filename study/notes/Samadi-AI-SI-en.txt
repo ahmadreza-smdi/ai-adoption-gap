@@ -1,0 +1,18 @@
+Ahmadreza Samadi · 18 December 2026
+Slovenia · AI use in selected industries · 2025 to 2026
+
+The share of small firms (10–49 people) using AI rose from 18.3% to 33.6%. For large firms (250 or more) it rose from 71.7% to 82.6%.
+
+Relative to its starting value, the small-firm share grew 83.6% and the large-firm share grew 15.2%. The gap narrowed by 4.4 percentage points, from 53.4 to 49.0.
+
+These are survey estimates of reported use of at least one listed AI technology. They cannot establish returns, frequency of use or the behavior of individual firms.
+
+The published study provides the EU figures and underlying data. This country comparison was calculated separately after reviewing those figures. This exploratory comparison was prepared with AI assistance.
+https://a-samadi.com/studies/ai-adoption-gap/#country-si
+
+Underlying analysis and archive
+Ahmadreza Samadi (2026). Business AI in Europe · 2026. Version 2.0.0. 16 December 2026.
+https://a-samadi.com/studies/business-ai-adoption/
+
+Source data © European Union, Eurostat. Table isoc_e_aits, December 2026. Eurostat bears no responsibility for the calculations and does not endorse this work.
+https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en

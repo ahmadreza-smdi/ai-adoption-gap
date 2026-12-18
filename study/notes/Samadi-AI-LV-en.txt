@@ -1,0 +1,18 @@
+Ahmadreza Samadi · 18 December 2026
+Latvia · AI use in selected industries · 2025 to 2026
+
+The share of small firms (10–49 people) using AI rose from 9.8% to 15.3%. For large firms (250 or more) it rose from 47.1% to 62.9%.
+
+Relative to its starting value, the small-firm share grew 56.1% and the large-firm share grew 33.5%. The gap widened by 10.3 percentage points, from 37.3 to 47.6.
+
+These are survey estimates of reported use of at least one listed AI technology. They cannot establish returns, frequency of use or the behavior of individual firms.
+
+The published study provides the EU figures and underlying data. This country comparison was calculated separately after reviewing those figures. This exploratory comparison was prepared with AI assistance.
+https://a-samadi.com/studies/ai-adoption-gap/#country-lv
+
+Underlying analysis and archive
+Ahmadreza Samadi (2026). Business AI in Europe · 2026. Version 2.0.0. 16 December 2026.
+https://a-samadi.com/studies/business-ai-adoption/
+
+Source data © European Union, Eurostat. Table isoc_e_aits, December 2026. Eurostat bears no responsibility for the calculations and does not endorse this work.
+https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en

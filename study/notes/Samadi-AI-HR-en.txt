@@ -1,0 +1,18 @@
+Ahmadreza Samadi · 18 December 2026
+Croatia · AI use in selected industries · 2025 to 2026
+
+The share of small firms (10–49 people) using AI rose from 12.8% to 20.7%. For large firms (250 or more) it rose from 39.6% to 55.5%.
+
+Relative to its starting value, the small-firm share grew 61.7% and the large-firm share grew 40.2%. The gap widened by 8.0 percentage points, from 26.8 to 34.8.
+
+These are survey estimates of reported use of at least one listed AI technology. They cannot establish returns, frequency of use or the behavior of individual firms.
+
+The published study provides the EU figures and underlying data. This country comparison was calculated separately after reviewing those figures. This exploratory comparison was prepared with AI assistance.
+https://a-samadi.com/studies/ai-adoption-gap/#country-hr
+
+Underlying analysis and archive
+Ahmadreza Samadi (2026). Business AI in Europe · 2026. Version 2.0.0. 16 December 2026.
+https://a-samadi.com/studies/business-ai-adoption/
+
+Source data © European Union, Eurostat. Table isoc_e_aits, December 2026. Eurostat bears no responsibility for the calculations and does not endorse this work.
+https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en

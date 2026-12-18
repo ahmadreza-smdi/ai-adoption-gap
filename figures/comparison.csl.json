@@ -1,0 +1,24 @@
+[
+  {
+    "id": "Samadi-AI-Gap-2026-v1",
+    "type": "dataset",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "title": "Are small firms catching up on AI in Europe?",
+    "version": "1.0",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          18
+        ]
+      ]
+    },
+    "URL": "https://a-samadi.com/studies/ai-adoption-gap/"
+  }
+]

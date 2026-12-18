@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+type: dataset
+title: "Are small firms catching up on AI in Europe?"
+version: "1.0"
+date-released: 2026-12-18
+authors:
+  - family-names: Samadi
+    given-names: Ahmadreza
+    website: "https://a-samadi.com/about.html"
+message: "Cite this analysis for the comparison. Credit Eurostat table isoc_e_aits separately for the source observations."
+url: "https://a-samadi.com/studies/ai-adoption-gap/"

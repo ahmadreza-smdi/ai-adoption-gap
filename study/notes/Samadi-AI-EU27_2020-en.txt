@@ -1,0 +1,18 @@
+Ahmadreza Samadi · 18 December 2026
+European Union · AI use in selected industries · 2025 to 2026
+
+The share of small firms (10–49 people) using AI rose from 17.0% to 28.8%. For large firms (250 or more) it rose from 55.0% to 70.8%.
+
+Relative to its starting value, the small-firm share grew 69.4% and the large-firm share grew 28.7%. The gap widened by 4.0 percentage points, from 38.0 to 42.0.
+
+These are survey estimates of reported use of at least one listed AI technology. They cannot establish returns, frequency of use or the behavior of individual firms.
+
+The published study provides the EU figures and underlying data. This country comparison was calculated separately after reviewing those figures. This exploratory comparison was prepared with AI assistance.
+https://a-samadi.com/studies/ai-adoption-gap/#eu
+
+Underlying analysis and archive
+Ahmadreza Samadi (2026). Business AI in Europe · 2026. Version 2.0.0. 16 December 2026.
+https://a-samadi.com/studies/business-ai-adoption/
+
+Source data © European Union, Eurostat. Table isoc_e_aits, December 2026. Eurostat bears no responsibility for the calculations and does not endorse this work.
+https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en

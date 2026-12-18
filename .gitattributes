@@ -1,0 +1,7 @@
+# Preserve the byte digests of both published packages on all platforms.
+study/** -text
+figures/** -text
+CITATION.cff -text
+same-gap.csv -text
+*.md diff
+*.py diff

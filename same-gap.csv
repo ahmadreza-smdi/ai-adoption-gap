@@ -1,0 +1,29 @@
+geo,name,role,flags,small_2025_pct,small_2026_pct,large_2025_pct,large_2026_pct,same_gap_share_pct,actual_minus_same_gap_pp,gap_change_pp,gap_direction,faster_relative_growth
+EU27_2020,European Union,EU,,17.0,28.8,55.0,70.8,32.8,-4.0,4.0,wider,small
+AT,Austria,country,,26.2,44.0,68.3,84.6,42.5,1.5,-1.5,narrower,small
+BE,Belgium,country,,28.8,45.2,76.4,89.6,42.0,3.2,-3.2,narrower,small
+BG,Bulgaria,country,,7.2,15.2,26.2,42.7,23.7,-8.5,8.5,wider,small
+CY,Cyprus,country,,7.7,18.3,35.1,44.9,17.5,0.8,-0.8,narrower,small
+CZ,Czechia,country,,13.4,30.4,54.1,73.8,33.1,-2.7,2.7,wider,small
+DE,Germany,country,,23.1,33.5,57.0,72.6,38.7,-5.2,5.2,wider,small
+DK,Denmark,country,,37.5,54.8,74.5,87.8,50.8,4.0,-4.0,narrower,small
+EE,Estonia,country,,20.7,30.4,52.9,65.8,33.6,-3.2,3.2,wider,small
+EL,Greece,country,,7.3,16.1,37.6,53.6,23.3,-7.2,7.2,wider,small
+ES,Spain,country,,17.2,28.6,57.5,74.4,34.1,-5.5,5.5,wider,small
+FI,Finland,country,,33.5,50.1,79.4,92.5,46.6,3.5,-3.5,narrower,small
+FR,France,country,,15.0,27.5,58.0,73.0,30.0,-2.5,2.5,wider,small
+HR,Croatia,country,,12.8,20.7,39.6,55.5,28.7,-8.0,8.0,wider,small
+HU,Hungary,country,,8.7,15.1,40.0,56.8,25.5,-10.4,10.4,wider,small
+IE,Ireland,country,,16.7,24.9,57.3,71.0,30.4,-5.5,5.5,wider,small
+IT,Italy,country,,14.2,26.8,53.1,68.0,29.1,-2.3,2.3,wider,small
+LT,Lithuania,country,,18.1,30.8,51.8,71.6,37.9,-7.1,7.1,wider,small
+LU,Luxembourg,country,,30.5,46.2,58.0,74.1,46.6,-0.4,0.4,wider,small
+LV,Latvia,country,,9.8,15.3,47.1,62.9,25.6,-10.3,10.3,wider,small
+MT,Malta,country,,18.0,27.7,51.7,66.2,32.5,-4.8,4.8,wider,small
+NL,Netherlands,flagged,10-49 2025 b,28.8,54.1,67.6,87.6,48.8,5.3,-5.3,narrower,small
+PL,Poland,country,,5.8,13.3,45.8,62.6,22.6,-9.3,9.3,wider,small
+PT,Portugal,country,,9.4,16.3,49.1,65.5,25.8,-9.5,9.5,wider,small
+RO,Romania,country,,4.1,10.1,20.8,34.3,17.6,-7.5,7.5,wider,small
+SE,Sweden,country,,30.7,44.4,71.9,84.1,42.9,1.5,-1.5,narrower,small
+SI,Slovenia,country,,18.3,33.6,71.7,82.6,29.2,4.4,-4.4,narrower,small
+SK,Slovakia,country,,15.6,23.9,43.7,59.6,31.5,-7.6,7.6,wider,small

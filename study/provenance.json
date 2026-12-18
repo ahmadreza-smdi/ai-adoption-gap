@@ -1,0 +1,114 @@
+{
+  "title": "Are small firms catching up on AI in Europe?",
+  "state": "Exploratory analysis prepared with AI assistance from the December 2026 Eurostat table.",
+  "prepared": "2026-12-17",
+  "study": {
+    "id": "Samadi-Europe-2026-v2",
+    "type": "dataset",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "title": "Business AI in Europe · 2026",
+    "version": "2.0.0",
+    "URL": "https://a-samadi.com/studies/business-ai-adoption/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          16
+        ]
+      ]
+    },
+    "language": "en",
+    "note": "Underlying study and data archive. The follow-up country counts are separate calculations."
+  },
+  "table": {
+    "id": "Eurostat-isoc-e-aits-20261215",
+    "type": "dataset",
+    "author": [
+      {
+        "literal": "Eurostat"
+      }
+    ],
+    "title": "Enterprises using AI technologies, by type of AI technology and size class",
+    "URL": "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          15
+        ]
+      ]
+    },
+    "language": "en",
+    "note": "Table isoc_e_aits. Source data © European Union, Eurostat. December 2026 vintage as archived for the original study."
+  },
+  "dimensions": {
+    "freq": "A",
+    "nace_r2_1": "C10-T951_X_L",
+    "ai_tech": "ANY",
+    "sizeclas": [
+      "10-49",
+      "GE250"
+    ],
+    "main_unit": "PC_ENT",
+    "sensitivity_unit": "PC_ENT_IUSE",
+    "years": [
+      2021,
+      2023,
+      2024,
+      2025,
+      2026
+    ]
+  },
+  "published_archive": {
+    "URL": "https://a-samadi.com/studies/business-ai-adoption/reproduce.zip",
+    "sha256": "b0c8f9a7c375fbccf2550ee793c48c8573878985fbc5178e30adcb930cbd6ae5",
+    "source_files": {
+      "isoc_e_aits.json": {
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aits?format=JSON&lang=EN",
+        "started": "2026-12-15T23:27:56.155755+00:00",
+        "downloaded": "2026-12-15T23:27:56.931704+00:00",
+        "sha256": "b810a06c864778a21249cf210d272bfe42393ce919aca86f4a527ca768441ed9",
+        "bytes": 247115,
+        "updated": "2026-12-15T11:00:00+0100"
+      },
+      "isoc_e_aits.tsv.gz": {
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/isoc_e_aits?format=TSV&compressed=true",
+        "started": "2026-12-15T23:27:56.156139+00:00",
+        "downloaded": "2026-12-15T23:27:56.641820+00:00",
+        "sha256": "887bfabb88a3e2f2923c9090ed5ae16e96064f8c2796c5c137baf4792104ab35",
+        "bytes": 51265
+      }
+    }
+  },
+  "new_analysis": {
+    "primary_period": [
+      2025,
+      2026
+    ],
+    "unflagged_EU_members": 26,
+    "omitted": {
+      "NL": "2025 10-49 b, series break. Included in sensitivity only."
+    },
+    "faster_relative_small": 26,
+    "wider_point_gap": 19,
+    "narrower_point_gap": 7,
+    "outcome": "Reported use of at least one listed AI technology. No causal, profitability or significance claim."
+  },
+  "version": "1.0",
+  "issued": "2026-12-18",
+  "creator": {
+    "name": "Ahmadreza Samadi",
+    "url": "https://a-samadi.com/about.html"
+  },
+  "comparison": {
+    "en": "https://a-samadi.com/studies/ai-adoption-gap/",
+    "fa": "https://a-samadi.com/fa/studies/ai-adoption-gap/"
+  }
+}

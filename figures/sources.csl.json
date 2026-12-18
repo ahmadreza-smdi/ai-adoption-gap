@@ -1,0 +1,48 @@
+[
+  {
+    "id": "Samadi-Europe-2026-v2",
+    "type": "dataset",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "title": "Business AI in Europe · 2026",
+    "version": "2.0.0",
+    "URL": "https://a-samadi.com/studies/business-ai-adoption/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          16
+        ]
+      ]
+    },
+    "language": "en",
+    "note": "Underlying study and data archive. The follow-up country counts are separate calculations."
+  },
+  {
+    "id": "Eurostat-isoc-e-aits-20261215",
+    "type": "dataset",
+    "author": [
+      {
+        "literal": "Eurostat"
+      }
+    ],
+    "title": "Enterprises using AI technologies, by type of AI technology and size class",
+    "URL": "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table?lang=en",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          15
+        ]
+      ]
+    },
+    "language": "en",
+    "note": "Table isoc_e_aits. Source data © European Union, Eurostat. December 2026 vintage as archived for the original study."
+  }
+]
