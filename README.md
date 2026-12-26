@@ -2,6 +2,8 @@
 
 [Ahmadreza Samadi](https://a-samadi.com/about.html) · 18 December 2026 · [Read the study](https://a-samadi.com/studies/ai-adoption-gap/) · [راهنمای فارسی](README.fa.md)
 
+**Which firms use AI for marketing?** In Poland the answer changes when you count only firms already using AI. [Compare seven uses across Europe](purposes/README.md) · [Offline reader](https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/purposes-v1.0.0/Samadi-AI-Use.html) · [فارسی](purposes/README.fa.md) · [العربية](purposes/README.ar.md)
+
 **EU small firms would have needed to reach 32.8% adoption in 2026 to keep the gap with large firms unchanged. They reached 28.8%.** Yet relative to their starting share, adoption grew faster among small firms.
 
 This repository shows how to check both claims using Eurostat survey estimates. It includes the published tables, Python code and charts for all 27 member states. The estimates describe firms in selected industries that reported using at least one of the AI technologies on the survey.

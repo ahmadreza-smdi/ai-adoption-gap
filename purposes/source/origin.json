@@ -1,0 +1,32 @@
+{
+  "isoc_e_aipn.json": {
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aipn?format=JSON&lang=EN",
+    "started": "2026-12-15T23:27:57.858314+00:00",
+    "downloaded": "2026-12-15T23:27:59.595756+00:00",
+    "sha256": "bd9c3d5466503398d69200045621f6cadad29ace379ceea371c8cf2e526227d2",
+    "bytes": 1732552,
+    "updated": "2026-12-15T11:00:00+0100"
+  },
+  "isoc_e_aips.tsv.gz": {
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/isoc_e_aips?format=TSV&compressed=true",
+    "started": "2026-12-15T23:27:57.617690+00:00",
+    "downloaded": "2026-12-15T23:27:58.050894+00:00",
+    "sha256": "54b0495be1016322bd4b51b69428accdbec02755b1fb9cf8f0444b1071c76a02",
+    "bytes": 54970
+  },
+  "isoc_e_aips.json": {
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_e_aips?format=JSON&lang=EN",
+    "started": "2026-12-15T23:27:56.933127+00:00",
+    "downloaded": "2026-12-15T23:27:57.616217+00:00",
+    "sha256": "42d08e7d890d9671a78cdcb3c4bde56f23ad3d24b3cf758f9fee45ed7d038b6b",
+    "bytes": 261065,
+    "updated": "2026-12-15T11:00:00+0100"
+  },
+  "isoc_e_aipn.tsv.gz": {
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/isoc_e_aipn?format=TSV&compressed=true",
+    "started": "2026-12-15T23:27:58.052532+00:00",
+    "downloaded": "2026-12-15T23:27:58.737999+00:00",
+    "sha256": "31add93b72a17353dd459c9917e261bde9cf68c19113bdff541d4065b2a046c2",
+    "bytes": 270766
+  }
+}

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+type: dataset
+title: "Is AI marketing more common in small firms or large firms?"
+authors:
+  - family-names: Samadi
+    given-names: Ahmadreza
+    website: "https://a-samadi.com/about.html"
+version: "1.0.0"
+date-released: 2026-12-26
+url: "https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/tag/purposes-v1.0.0"
+message: "Cite this follow-up for the analysis. Credit Eurostat tables isoc_e_aips and isoc_e_aipn for the data."
+abstract: "In 2026 the order of small and large firms reversed in 11 of 126 usable national comparisons across 18 EU countries when the base changed from all covered firms to firms already using AI. Sixty-three comparisons were excluded. Ten reversals exceeded the rounding margin on both differences."

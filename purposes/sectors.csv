@@ -1,0 +1,4 @@
+year,geo,sector,purpose,sector_all,benchmark_all,sector_users,benchmark_users,sector_minus_benchmark_all_pp,sector_minus_benchmark_users_pp,result,both_gaps_over_0_1_pp
+2026,EU27_2020,M,MKTG_SLS,13.6,13.9,36.7,41.2,-0.3,-4.5,same,yes
+2026,EU27_2020,F,ORG_BAM,8.7,13.5,36.6,40.0,-4.8,-3.4,same,yes
+2026,EU27_2020,H,LOG,4.0,2.7,18.1,7.9,1.3,10.2,same,yes

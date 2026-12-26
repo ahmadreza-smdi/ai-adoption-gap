@@ -1,0 +1,10 @@
+TY  - DATA
+TI  - Is AI marketing more common in small firms or large firms?
+AU  - Samadi, Ahmadreza
+PY  - 2026
+DA  - 2026/12/26
+ET  - 1.0.0
+AB  - In 2026 the order of small and large firms reversed in 11 of 126 usable national comparisons across 18 EU countries when the base changed from all covered firms to firms already using AI. Sixty-three comparisons were excluded. Ten reversals exceeded the rounding margin on both differences.
+UR  - https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/tag/purposes-v1.0.0
+N1  - Exploratory analysis of Eurostat isoc_e_aips and isoc_e_aipn. Credit Eurostat for the underlying data.
+ER  -

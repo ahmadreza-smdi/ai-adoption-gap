@@ -2,6 +2,8 @@
 
 [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · ۱۸ دسامبر ۲۰۲۶ · [متن پژوهش](https://a-samadi.com/fa/studies/ai-adoption-gap/) · [English](README.md)
 
+**بازاریابی با هوش مصنوعی در کدام شرکت‌ها رایج‌تر است؟** در لهستان اگر فقط شرکت‌های کاربر هوش مصنوعی را بشماریم، پاسخ عوض می‌شود. [مقایسهٔ هفت کاربرد در اروپا](purposes/README.fa.md) · [ابزار آفلاین](https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/purposes-v1.0.0/Samadi-AI-Use.html) · [العربية](purposes/README.ar.md)
+
 **برای اینکه فاصلهٔ دو گروه در اتحادیهٔ اروپا ثابت بماند، سهم شرکت‌های کوچک استفاده‌کننده از هوش مصنوعی باید در سال ۲۰۲۶ به ۳۲٫۸٪ می‌رسید. رقم ثبت‌شده ۲۸٫۸٪ بود.** با این حال، نرخ استفاده در شرکت‌های کوچک نسبت به مقدار اولیه‌اش سریع‌تر رشد کرد.
 
 [نمودارها و یادداشت‌های کشورها](countries.md) · [دریافت همهٔ فایل‌ها](https://github.com/ahmadreza-smdi/ai-adoption-gap/archive/refs/heads/main.zip) · [داده‌ها و کد محاسبه](https://a-samadi.com/studies/ai-adoption-gap/reproduce.zip)
