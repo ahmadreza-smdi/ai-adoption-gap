@@ -1,0 +1,110 @@
+<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="author" content="Ahmadreza Samadi"><title>Was price the only reason? · Ahmadreza Samadi</title>
+<style>
+*{box-sizing:border-box}body{max-width:1076px;width:93%;margin:0 auto;background:#f6faf9;color:#102f3a;font:1rem/1.53 -apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,sans-serif;overflow-wrap:anywhere}
+header,footer,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:.45rem;flex-wrap:wrap}
+header{margin:1rem 0 1.65rem;padding-bottom:.8rem;border-bottom:1px solid #b7ccc8}strong{font-weight:680}
+nav{gap:.25rem}button,select{font:inherit;background:#fff;color:inherit;border:1px solid #6f8889;border-radius:.58rem;min-height:44px;padding:.46rem .8rem;max-width:100%}button,select,summary,input{cursor:pointer}button:hover,select:hover{background:#e2f5ee}button[aria-pressed=true]{background:#104f47;color:#fff;border-color:#104f47}
+:focus-visible{outline:3px solid #a34a08;outline-offset:3px}h1{font-size:clamp(2rem,4.7vw,3.55rem);line-height:1.13;letter-spacing:-.043em;margin:.2em 0}h2,h3,p{margin:.5rem 0}h2{font-size:1.23rem;line-height:1.32}h3{font-size:1.04rem}p,small,footer,summary{color:#334e57}
+:lang(ar),:lang(fa){letter-spacing:normal;line-height:1.72}main{padding-bottom:1.5rem}.kicker{color:#126454;font-size:.87rem;font-weight:690}#intro{max-width:820px;font-size:1.13rem}#try{font-weight:640;color:#114c48}
+.box{padding:clamp(.85rem,2.1vw,1.45rem);border:1px solid #bfd4cf;border-radius:1rem;background:white;margin-top:1rem;min-width:0}
+label{font-weight:650;display:block;margin-bottom:.3rem}
+.controls{background:#e3f4ed;display:grid;grid-template-columns:1fr 1fr auto;gap:.6rem 1rem;align-items:end}.controls>div{min-width:0}.controls p{margin:0;grid-column:1/-1;font-size:.94rem}select{width:100%}
+.columns{display:grid;grid-template-columns:1.12fr 1fr;gap:1rem}.columns section{min-width:0}
+.numeric,bdi,td{font-variant-numeric:tabular-nums}#tiles{display:grid;grid-template-columns:repeat(50,minmax(0,1fr));gap:2px;direction:ltr;background:white;margin:1.15rem 0 .75rem;line-height:0}#tiles i{aspect-ratio:1;border-radius:1px}i.a{background:#087567}i.b{background:#5b4b96;border-radius:50%!important}i.c{background:#d5e0e2}
+.key{display:grid;grid-template-columns:auto 1fr auto;gap:.42rem .65rem;align-items:center;margin-top:.7rem}.key i{width:.9rem;height:.9rem;display:block;border-radius:1px}.key bdi{font-weight:700}
+.subtle{background:#f0f5fc;border:1px solid #c9d9e8;border-radius:.6rem;padding:.7rem 1rem;margin:1rem 0}
+#alone{font-size:2rem;font-weight:730;color:#075b50}input{width:100%;height:34px;margin:0 auto;accent-color:#086858}#why{font-size:.96rem}#range{font-weight:700;font-size:1.2rem}#groupTitle,#chosen{font-size:1.1rem}#limit{margin-top:1.2rem}
+table{width:100%;border-collapse:collapse;line-height:1.4;margin-top:.5rem}th,td{padding:.49rem .3rem;border-block-end:1px solid #d5e0dc;text-align:end;vertical-align:middle}th:first-child{text-align:start}thead th{font-size:.87rem;font-weight:600}tbody th{font-size:.94rem;font-weight:470}tbody tr.sel{color:#104c42;background:#def6eb}.sel th,.sel td{font-weight:700}#verified{font-weight:640;color:#18554c}
+summary{font-weight:650;min-height:38px;padding-top:.45rem}details{margin-top:.7rem}#method{padding:.3rem 0 .55rem}footer{padding:1rem 0 2.6rem;border-top:1px solid #b8cdca;font-size:.9rem}.note{font-size:.92rem}#ask{background:#dcf4ec;padding:1rem;border-radius:.6rem}
+@media(max-width:770px){.columns{display:block}.controls{grid-template-columns:1fr}.controls button{justify-self:start}header{margin:.75rem 0 1rem;padding-inline:.55rem}#tiles{gap:1px}h2{font-size:1.1rem}nav button{padding-inline:.61rem}}@media(max-width:400px){th,td{padding-inline:.19rem;font-size:.86rem}tbody th,thead th{font-size:.82rem}select{padding-inline:.3rem}#tiles{grid-template-columns:repeat(40,minmax(0,1fr))}}
+</style></head>
+<body><header><strong dir="ltr" lang="en">Ahmadreza Samadi</strong><nav aria-label="Language"><button type="button" lang="en" data-lang="en">English</button><button type="button" lang="fa" data-lang="fa">فارسی</button><button type="button" lang="ar" data-lang="ar">العربية</button></nav></header>
+<main><div class="kicker" data-t="study"></div><h1 data-t="headline"></h1><p id="intro" data-t="lead"></p><p id="try" data-t="try"></p>
+<button type="button" id="spain" data-t="trySpain"></button>
+<div class="box controls"><div><label for="group" data-t="group"></label><select id="group"></select></div><div><label for="reason" data-t="reason"></label><select id="reason"></select></div><button id="reset" data-t="reset"></button>
+<p><span data-t="audience"></span> · <strong><bdi id="audience"></bdi></strong></p></div>
+<div class="columns"><section class="box"><div class="kicker" data-t="model"></div><h2 id="groupTitle"></h2>
+<div id="tiles" aria-hidden="true"></div>
+<div class="key"><i class="a"></i><span data-t="only"></span><bdi id="a"></bdi>
+<i class="b"></i><span data-t="together"></span><bdi id="b"></bdi>
+<i class="c"></i><span data-t="others"></span><bdi id="c"></bdi></div>
+<p class="note" data-t="chart"></p>
+</section>
+<section class="box"><div class="kicker" data-t="reason"></div><h2 id="chosen"></h2>
+<div class="row"><span data-t="picked"></span><strong><bdi id="reported"></bdi></strong></div>
+<div class="subtle"><div data-t="possible"></div><bdi id="range" dir="ltr"></bdi></div>
+<div class="row"><label for="select" data-t="setting"></label><output id="alone" for="select" dir="auto"></output></div>
+<input type="range" id="select" min="0" max="326" step="1" value="326">
+<div class="row"><button id="few" data-t="min"></button><button id="many" data-t="max"></button></div>
+<h3 id="limit" data-t="cap"></h3><p id="why"></p><p id="largest" class="note"></p>
+<h3 data-t="subset"></h3>
+<p id="part" role="status" aria-atomic="true"></p><p id="forced" class="note"></p>
+</section></div>
+<div class="columns"><section class="box"><h2 data-t="dataTitle" id="allTitle"></h2><table aria-labelledby="allTitle"><thead><tr><th scope="col" data-t="label"></th><th scope="col" data-t="reported"></th><th scope="col" data-t="calculated"></th></tr></thead><tbody id="evidence"></tbody></table><p id="verified"></p>
+<details id="combos"><summary id="comboTitle" data-t="view"></summary><table aria-labelledby="comboTitle"><thead><tr><th scope="col" data-t="label"></th><th scope="col" data-t="units"></th></tr></thead><tbody id="patterns"></tbody></table></details></section>
+<section class="box"><div id="ask"><h2 data-t="what"></h2><p data-t="buyer"></p></div><h3 data-t="basis"></h3><p data-t="assume"></p><p data-t="source"></p><p dir="ltr" class="note" lang="en">Eurostat · <span id="tableID"></span> · PC_ENT_AI_EC · 15 Dec 2026</p></section></div>
+</main><footer><span data-t="credit"></span><span dir="ltr" lang="en">a-samadi.com · 1.0 · 28 Dec 2026</span></footer>
+<script>
+'use strict';
+const db={"EU":[99,402,674,550,544,426,405,279,207],"10-49":[94,393,670,547,546,426,401,284,225],"50-249":[126,434,691,552,527,425,413,260,137],"GE250":[103,445,702,617,568,432,449,230,123],"EU-F":[85,402,700,570,579,417,362,303,247],"EU-H":[84,438,657,499,532,399,421,225,209],"AT":[141,266,624,563,534,398,380,279,307],"BG":[53,541,720,538,517,564,519,279,231],"HR":[82,571,489,484,510,478,395,168,164],"CY":[67,456,598,482,509,514,451,322,138],"EL":[117,401,754,500,472,509,412,319,146],"HU":[92,415,544,432,472,311,323,297,254],"LU":[60,320,607,546,532,308,409,255,60],"NL":[59,247,578,340,319,380,286,153,104],"PL":[54,560,631,561,546,449,332,315,361],"PT":[132,647,656,506,522,406,434,277,208],"SK":[84,430,620,656,641,496,526,335,198],"SI":[99,425,540,579,582,496,492,307,238],"ES":[87,469,796,522,539,357,471,280,132],"SE":[69,294,619,420,316,353,341,260,250]},texts={"study":["Business AI · 2026","هوش مصنوعی در کسب‌وکار · ۲۰۲۶","الذكاء الاصطناعي في الأعمال · ٢٠٢٦"],"headline":["Was price the only reason?","آیا قیمت تنها دلیل بود؟","هل كان السعر هو السبب الوحيد؟"],"lead":["In the EU survey, 40.2% of firms that considered AI but did not use it cited high costs. They could choose several reasons. How many chose cost alone?","در پیمایش اتحادیهٔ اروپا، ۴۰٫۲٪ از شرکت‌هایی که استفاده از هوش مصنوعی را بررسی کردند اما به کار نگرفتند، هزینهٔ بالا را مطرح کردند. انتخاب چند دلیل ممکن بود. برای چند شرکت هزینه تنها دلیل بود؟","في مسح الاتحاد الأوروبي، أشارت ٤٠٫٢٪ من الشركات التي فكّرت في استخدام الذكاء الاصطناعي ولم تستخدمه إلى ارتفاع التكلفة. كان بالإمكان اختيار عدة أسباب. فكم شركة اختارت التكلفة وحدها؟"],"try":["Move the slider. Every published percentage below stays the same.","نوار را جابه‌جا کنید. همهٔ درصدهای منتشرشده در جدول پایین ثابت می‌مانند.","حرّك المؤشر. تبقى جميع النسب المنشورة في الجدول أدناه ثابتة."],"group":["Group","گروه","المجموعة"],"reason":["Reason to examine","دلیل مورد بررسی","السبب المراد فحصه"],"total":["All EU sectors covered","همهٔ بخش‌های تحت پوشش در اتحادیهٔ اروپا","كل القطاعات المشمولة في الاتحاد الأوروبي"],"size1":["EU · 10–49 people","اتحادیهٔ اروپا · ۱۰ تا ۴۹ نفر","الاتحاد الأوروبي · من ١٠ إلى ٤٩ شخصًا"],"size2":["EU · 50–249 people","اتحادیهٔ اروپا · ۵۰ تا ۲۴۹ نفر","الاتحاد الأوروبي · من ٥٠ إلى ٢٤٩ شخصًا"],"size3":["EU · 250 people or more","اتحادیهٔ اروپا · ۲۵۰ نفر و بیشتر","الاتحاد الأوروبي · ٢٥٠ شخصًا فأكثر"],"sector1":["EU · Construction","اتحادیهٔ اروپا · ساخت‌وساز","الاتحاد الأوروبي · البناء"],"sector2":["EU · Transport and storage","اتحادیهٔ اروپا · حمل‌ونقل و انبارداری","الاتحاد الأوروبي · النقل والتخزين"],"countries":["Countries with complete data","کشورهای دارای دادهٔ کامل","بلدان تتوفر بياناتها كاملة"],"EU":["EU comparisons","مقایسه‌های اتحادیهٔ اروپا","مقارنات الاتحاد الأوروبي"],"cost":["High costs","هزینهٔ بالا","ارتفاع التكلفة"],"skill":["Missing expertise","کمبود تخصص مرتبط","نقص الخبرة المناسبة"],"privacy":["Data protection and privacy concerns","نگرانی دربارهٔ حفاظت از داده و حریم خصوصی","مخاوف حماية البيانات والخصوصية"],"legal":["Unclear legal consequences","ابهام در پیامدهای حقوقی","غموض العواقب القانونية"],"fit":["Incompatible systems","ناسازگاری با سیستم‌های موجود","عدم توافق الأنظمة"],"data":["Data quality or availability","کیفیت یا دسترسی به داده","جودة البيانات أو توافرها"],"eth":["Ethical considerations","ملاحظات اخلاقی","اعتبارات أخلاقية"],"use":["No perceived use","نداشتن کاربرد از دید شرکت","عدم وجود فائدة في نظر الشركة"],"audience":["Share of all covered firms that considered AI without using it","سهم شرکت‌هایی که استفاده از هوش مصنوعی را بررسی کردند ولی آن را به کار نگرفتند، از کل شرکت‌های تحت پوشش","نسبة الشركات التي فكّرت في استخدام الذكاء الاصطناعي ولم تستخدمه من مجموع الشركات المشمولة"],"model":["1,000 fictional units in that group","۱٬۰۰۰ واحد فرضی از این گروه","١٬٠٠٠ وحدة افتراضية من تلك المجموعة"],"chart":["Each mark represents one fictional unit. Changing the slider redistributes the answers.","هر نشان یک واحد فرضی است. با حرکت نوار، پاسخ‌ها دوباره توزیع می‌شوند.","كل علامة تمثل وحدة افتراضية. يُعاد توزيع الإجابات في كل سيناريو."],"only":["Only this reason","فقط همین دلیل","هذا السبب وحده"],"together":["Also another reason","همراه دلیل دیگر","مع سبب آخر"],"others":["Other reasons only","فقط دلایل دیگر","أسباب أخرى فقط"],"picked":["Cited this reason","سهم اشاره به این دلیل","نسبة ذكر هذا السبب"],"possible":["Possible share citing it alone","سهم ممکن برای این دلیل به‌تنهایی","النسبة الممكنة لاختياره وحده"],"setting":["Set the share choosing this reason alone","سهم انتخاب فقط این دلیل را تعیین کنید","حدّد نسبة اختيار هذا السبب وحده"],"min":["Fewest alone","کمترین حالت","الحد الأدنى"],"max":["Most alone","بیشترین حالت","الحد الأقصى"],"cap":["Why the limit?","دلیل این سقف چیست؟","لماذا هذا الحد؟"],"bound":["The largest other group accounts for {a}. That leaves {b} outside it. The exclusive share can be no larger than that remainder or the {c} citing the selected reason.","بیشترین سهم در میان دلایل دیگر {a} است. بیرون از آن گروه {b} می‌ماند. سهم کسانی که فقط دلیل انتخابی را آورده‌اند، حداکثر برابر با مقدار کوچک‌تر از این باقیمانده و سهم {c} برای دلیل انتخابی است.","تبلغ أكبر نسبة لسبب آخر {a}، فيبقى خارجها {b}. لا يمكن أن تتخطى نسبة من اختاروا السبب المحدد وحده هذه النسبة المتبقية أو نسبة {c} التي ذكرته."],"dataTitle":["Check all eight answers","هر هشت پاسخ را بررسی کنید","تحقّق من الإجابات الثماني"],"label":["Reason","دلیل","السبب"],"reported":["Published","منتشرشده","المنشور"],"calculated":["Simulated","شبیه‌سازی","المحاكاة"],"correct":["All eight percentages match","هر هشت درصد مطابقت دارند","تطابقت النسب الثماني"],"view":["Inspect the fictional combinations","دیدن ترکیب پاسخ‌های فرضی","استعرض مجموعات الإجابات الافتراضية"],"units":["Units","واحد","الوحدات"],"what":["Before negotiating a discount","پیش از مذاکره برای تخفیف","قبل التفاوض على خصم"],"buyer":["Ask the team what would still prevent a trial at zero licence cost. For example, who would check the output, and what information could they use? The survey cannot predict who would buy.","از تیم بپرسید اگر حق استفاده رایگان بود، چه چیزی هنوز مانع آزمایش می‌شد. برای نمونه، چه کسی نتیجه را بررسی می‌کرد و به چه اطلاعاتی دسترسی داشت؟ این پیمایش خرید آینده را پیش‌بینی نمی‌کند.","اسأل الفريق عمّا سيظل يمنع التجربة لو أصبح الترخيص مجانيًا. مثلًا، من سيراجع النتيجة وأي معلومات يمكنه استخدامها؟ لا يتنبأ المسح بمن سيشتري."],"basis":["Data and assumptions","داده‌ها و فرض‌ها","البيانات والافتراضات"],"assume":["The model treats eight rounded percentages as exact shares of the same group. Real survey estimates are weighted and coverage may vary by item. The range describes possible combinations under that assumption. It gives no probability or measure of uncertainty.","مدل فرض می‌کند هر هشت درصد گرد‌شده، سهم‌های دقیق یک گروه یکسان هستند. برآوردهای واقعی وزن‌دارند و پوشش پرسش‌ها ممکن است یکسان نباشد. بازه فقط ترکیب‌های ممکن تحت این فرض را نشان می‌دهد و احتمال یا عدم‌قطعیت آماری را نمی‌سنجد.","يعامل النموذج النسب الثماني المقرّبة كأنها نسب دقيقة لمجموعة واحدة. تقديرات المسح مرجّحة وقد تختلف التغطية حسب البند. يعرض النطاق تركيبات ممكنة وفق هذا الافتراض، ولا يقيس الاحتمال أو عدم اليقين الإحصائي."],"source":["Eurostat · 2026 · Selected industries with at least 10 employees and self-employed people combined. The reasons apply to firms that considered AI but did not use it. Fourteen countries have complete unflagged data here. We excluded real estate because three answers were unavailable.","یورواستات · ۲۰۲۶ · بخش‌های منتخب با دست‌کم ۱۰ شاغل، شامل کارکنان و افراد خوداشتغال. دلایل مربوط به شرکت‌هایی است که هوش مصنوعی را بررسی کردند ولی به کار نگرفتند. داده‌های ۱۴ کشور کامل و بدون علامت هشدار بود. سه پاسخ در بخش املاک موجود نبود و این بخش را کنار گذاشتیم.","يوروستات · ٢٠٢٦ · قطاعات مختارة تضم شركات يعمل فيها عشرة أشخاص على الأقل من الموظفين والعاملين لحسابهم الخاص. تخصّ الأسباب الشركات التي فكّرت في استخدام الذكاء الاصطناعي ولم تستخدمه. توفرت بيانات كاملة بلا إشارات تحذير لأربعة عشر بلدًا. استُبعد قطاع العقارات لغياب ثلاث إجابات."],"credit":["Analysis and tool by Ahmadreza Samadi with AI assistance. No independent review or Eurostat endorsement. Runs offline.","تحلیل و ابزار از احمدرضا صمدی با کمک هوش مصنوعی. بدون بازبینی مستقل یا تأیید یورواستات. قابل استفاده بدون اینترنت.","تحليل وأداة من إعداد أحمدرضا صمدي بمساعدة الذكاء الاصطناعي. لم يخضع العمل لمراجعة مستقلة ولم تعتمده يوروستات. يعمل دون اتصال."],"reset":["Original example","مثال اولیه","المثال الأصلي"]},reasons=['cost','skill','privacy','legal','fit','data','eth','use'],ids=['EU','10-49','50-249','GE250','EU-F','EU-H'],labels=['total','size1','size2','size3','sector1','sector2'];
+Object.assign(texts,{"trySpain":["Try Spain · High costs","مثال اسپانیا · هزینهٔ زیاد","جرّب إسبانيا · ارتفاع التكلفة"],"subset":["Among these, how many gave another reason?","چند واحد دلیل دیگری هم داشتند؟","كم منهم اختار سببًا آخر أيضًا؟"],"part":["Of the {p} fictional units that picked this reason, at least {min} must pick another. Your arrangement has {selected} with another reason.","از {p} واحد فرضی که این دلیل را انتخاب کرده‌اند، دست‌کم {min} واحد باید دلیل دیگری هم داشته باشند. در چیدمان شما این تعداد {selected} است.","من بين {p} وحدة افتراضية اختارت هذا السبب، لا بد أن تختار {min} وحدة على الأقل سببًا آخر أيضًا. في التوزيع الحالي عددها {selected}."],"must":["Even the minimum exceeds half of this smaller group.","حتی حداقل تعداد هم از نصف این گروه کوچک‌تر بیشتر است.","حتى الحد الأدنى يتجاوز نصف هذه المجموعة الأصغر."],"possible":["The minimum is at most half of this smaller group. Move the slider to test another arrangement.","حداقل تعداد از نصف این گروه کوچک‌تر بیشتر نیست. برای آزمودن چیدمانی دیگر، لغزنده را جابه‌جا کنید.","الحد الأدنى لا يتجاوز نصف هذه المجموعة الأصغر. حرّك المؤشر لتجربة توزيع آخر."]});
+const $=id=>document.getElementById(id),put=(id,v)=>$(id).textContent=v,t=k=>texts[k][['en','fa','ar'].indexOf(lang)];
+let lang='en',digits,integer,region;
+const pct=v=>digits.format(v/1000),num=v=>integer.format(v),label=g=>ids.includes(g)?t(labels[ids.indexOf(g)]):region.of(g==='EL'?'GR':g);
+const tiles=Array.from({length:1000},()=>{const e=document.createElement('i');$('tiles').append(e);return e});
+function row(parent,values,selected=false){
+ const r=document.createElement('tr');r.className=selected?'sel':'';
+ values.forEach((v,i)=>{const a=document.createElement(i?'td':'th');if(!i)a.scope='row';a.textContent=v;r.append(a)});$(parent).append(r)
+}
+function update(end=false){
+ const group=$('group').value,i=+$('reason').value,[base,...v]=db[group],p=v[i],other=Math.max(...v.filter((x,j)=>j!==i)),upper=Math.min(p,1000-other);
+ const slide=$('select');slide.max=upper;if(end)slide.value=upper;
+ const a=+slide.value;slide.setAttribute('aria-valuetext',pct(a));
+ const sets=Array.from({length:1000},(_,k)=>k<p?1<<i:0);
+ let start=0;
+ v.forEach((count,j)=>{if(j===i)return;
+   for(let k=0;k<count;k++){sets[a+(start+k)%(1000-a)]|=1<<j}
+   start+=count
+ });
+ const weights=new Map(),totals=Array(8).fill(0),categories={a:0,b:0,c:0};
+ sets.forEach((mask,k)=>{
+  if(!mask)throw Error('Missing answer');
+  weights.set(mask,(weights.get(mask)||0)+1);
+  for(let j=0;j<8;j++)if(mask&(1<<j))totals[j]++;
+  const c=mask===(1<<i)?'a':mask&(1<<i)?'b':'c';categories[c]++;
+  if(tiles[k].className!==c)tiles[k].className=c;
+ });
+ if(categories.a!==a||categories.b!==p-a||totals.some((q,j)=>q!==v[j]))throw Error('Invalid margins');
+ put('groupTitle',label(group)+' · '+t(reasons[i]));put('chosen',t(reasons[i]));put('audience',pct(base));put('reported',pct(p));
+ put('range',pct(0)+' – '+pct(upper));put('alone',pct(a));put('tableID',group==='EU-F'||group==='EU-H'?'isoc_e_airnun':'isoc_e_airnus');
+ for(const k of ['a','b','c'])put(k,num(categories[k])+' · '+pct(categories[k]));
+ put('why',t('bound').replace('{a}',pct(other)).replace('{b}',pct(1000-other)).replace('{c}',pct(p)));
+ put('largest',reasons.filter((r,j)=>v[j]===other&&j!==i).map(t).join(' / ')+' · '+pct(other));
+ $('evidence').replaceChildren();reasons.forEach((k,j)=>row('evidence',[t(k),pct(v[j]),pct(totals[j])],i===j));
+ $('patterns').replaceChildren();for(const [mask,w] of weights)row('patterns',[reasons.filter((_,j)=>mask&(1<<j)).map(t).join(' + '),num(w)],mask===(1<<i));
+ const minimum=p-upper;
+ put('part',t('part').replace('{p}',num(p)).replace('{min}',num(minimum)).replace('{selected}',num(p-a)));
+ put('forced',t(2*minimum>p?'must':'possible'));
+ put('verified',t('correct'))
+}
+function redraw(l,reset=false){
+ const g=reset?'EU':$('group').value||'EU',idx=reset?'0':$('reason').value||'0';
+ lang=l;document.documentElement.lang=l;document.documentElement.dir=l==='en'?'ltr':'rtl';
+ const localDigits=l==='ar'?'ar-u-nu-arab':l;digits=new Intl.NumberFormat(localDigits,{style:'percent',minimumFractionDigits:1,maximumFractionDigits:1});integer=new Intl.NumberFormat(localDigits);
+ region=new Intl.DisplayNames(l,{type:'region'});document.title=t('headline')+' · Ahmadreza Samadi';
+ document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));
+ document.querySelectorAll('[data-lang]').forEach(e=>e.setAttribute('aria-pressed',String(e.dataset.lang===lang)));
+ $('group').replaceChildren();for(const [key,all]of [['EU',ids],['countries',Object.keys(db).filter(k=>!ids.includes(k)).sort((a,b)=>label(a).localeCompare(label(b),l))]]){
+ const part=document.createElement('optgroup');part.label=t(key);for(const x of all)part.append(new Option(label(x),x));$('group').append(part)
+ }
+ $('reason').replaceChildren();reasons.forEach((r,j)=>$('reason').add(new Option(t(r),j)));$('group').value=g;$('reason').value=idx;update(reset)
+}
+for(const id of ['group','reason'])$(id).onchange=()=>update(true);
+$('select').oninput=()=>update();$('few').onclick=()=>{$('select').value='0';update()};$('many').onclick=()=>update(true);
+$('spain').onclick=()=>{$('group').value='ES';$('reason').value='0';update(true)};
+$('reset').onclick=()=>redraw(lang,true);
+document.querySelectorAll('[data-lang]').forEach(e=>e.onclick=()=>redraw(e.dataset.lang));
+redraw(lang,true);
+</script></body></html>

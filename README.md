@@ -4,6 +4,8 @@
 
 **Which firms use AI for marketing?** In Poland the answer changes when you count only firms already using AI. [Compare seven uses across Europe](purposes/README.md) · [Offline reader](https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/purposes-v1.0.0/Samadi-AI-Use.html) · [فارسی](purposes/README.fa.md) · [العربية](purposes/README.ar.md)
 
+**Was cost the only barrier to AI adoption?** In Spain, 46.9% of firms that considered AI without using it cited high costs. If both survey percentages cover the same group, more than half of those citing cost also lacked relevant expertise. [See the calculation](barriers/README.md) · [Test your team’s counts](barriers/TEAM.md) · [Español](barriers/README.es.md) · [فارسی](barriers/README.fa.md) · [العربية](barriers/README.ar.md)
+
 **EU small firms would have needed to reach 32.8% adoption in 2026 to keep the gap with large firms unchanged. They reached 28.8%.** Yet relative to their starting share, adoption grew faster among small firms.
 
 This repository shows how to check both claims using Eurostat survey estimates. It includes the published tables, Python code and charts for all 27 member states. The estimates describe firms in selected industries that reported using at least one of the AI technologies on the survey.

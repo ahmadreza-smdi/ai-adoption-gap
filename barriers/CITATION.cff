@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: Cite this follow-up for the analysis. Credit Eurostat tables isoc_e_airnus and isoc_e_airnun separately.
+type: dataset
+title: AI adoption barriers in Europe. Was cost the only reason?
+version: 1.0.0
+date-released: '2026-12-28'
+authors:
+- family-names: Samadi
+  given-names: Ahmadreza
+  website: https://a-samadi.com/about.html
+url: https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/tag/barriers-v1.0.0
+abstract: An exploratory comparison of overlapping reasons for considering AI without using it. The model uses 2026 Eurostat percentages for 20 complete groups. It cannot identify individual survey responses or estimate the effect of a discount.
+keywords:
+- AI adoption
+- business AI
+- Eurostat
+- survey analysis
+- procurement

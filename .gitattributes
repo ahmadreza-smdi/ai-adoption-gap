@@ -1,4 +1,5 @@
-# Preserve the byte digests of both published packages on all platforms.
+# Preserve the byte digests of published packages on all platforms.
+barriers/** -text
 study/** -text
 figures/** -text
 CITATION.cff -text

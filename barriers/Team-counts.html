@@ -1,0 +1,92 @@
+<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="author" content="Ahmadreza Samadi"><title>Did most teams cite price alone? · Ahmadreza Samadi</title>
+<style>
+*{box-sizing:border-box}body{max-width:1076px;width:93%;margin:0 auto;background:#f6faf9;color:#102f3a;font:1rem/1.53 -apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,sans-serif;overflow-wrap:anywhere}
+header,footer,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:.45rem;flex-wrap:wrap}
+header{margin:1rem 0 1.65rem;padding-bottom:.8rem;border-bottom:1px solid #b7ccc8}strong{font-weight:680}
+nav{gap:.25rem}button,select{font:inherit;background:#fff;color:inherit;border:1px solid #6f8889;border-radius:.58rem;min-height:44px;padding:.46rem .8rem;max-width:100%}button,select,summary,input{cursor:pointer}button:hover,select:hover{background:#e2f5ee}button[aria-pressed=true]{background:#104f47;color:#fff;border-color:#104f47}
+:focus-visible{outline:3px solid #a34a08;outline-offset:3px}h1{font-size:clamp(2rem,4.7vw,3.55rem);line-height:1.13;letter-spacing:-.043em;margin:.2em 0}h2,h3,p{margin:.5rem 0}h2{font-size:1.23rem;line-height:1.32}h3{font-size:1.04rem}p,small,footer,summary{color:#334e57}
+:lang(ar),:lang(fa){letter-spacing:normal;line-height:1.72}main{padding-bottom:1.5rem}.kicker{color:#126454;font-size:.87rem;font-weight:690}#intro{max-width:820px;font-size:1.13rem}#try{font-weight:640;color:#114c48}
+.box{padding:clamp(.85rem,2.1vw,1.45rem);border:1px solid #bfd4cf;border-radius:1rem;background:white;margin-top:1rem;min-width:0}
+label{font-weight:650;display:block;margin-bottom:.3rem}
+.controls{background:#e3f4ed;display:grid;grid-template-columns:1fr 1fr auto;gap:.6rem 1rem;align-items:end}.controls>div{min-width:0}.controls p{margin:0;grid-column:1/-1;font-size:.94rem}select{width:100%}
+.columns{display:grid;grid-template-columns:1.12fr 1fr;gap:1rem}.columns section{min-width:0}
+.numeric,bdi,td{font-variant-numeric:tabular-nums}#tiles{display:grid;grid-template-columns:repeat(50,minmax(0,1fr));gap:2px;direction:ltr;background:white;margin:1.15rem 0 .75rem;line-height:0}#tiles i{aspect-ratio:1;border-radius:1px}i.a{background:#087567}i.b{background:#5b4b96;border-radius:50%!important}i.c{background:#d5e0e2}
+.key{display:grid;grid-template-columns:auto 1fr auto;gap:.42rem .65rem;align-items:center;margin-top:.7rem}.key i{width:.9rem;height:.9rem;display:block;border-radius:1px}.key bdi{font-weight:700}
+.subtle{background:#f0f5fc;border:1px solid #c9d9e8;border-radius:.6rem;padding:.7rem 1rem;margin:1rem 0}
+#alone{font-size:2rem;font-weight:730;color:#075b50}input{width:100%;height:34px;margin:0 auto;accent-color:#086858}#why{font-size:.96rem}#range{font-weight:700;font-size:1.2rem}#groupTitle,#chosen{font-size:1.1rem}#limit{margin-top:1.2rem}
+table{width:100%;border-collapse:collapse;line-height:1.4;margin-top:.5rem}th,td{padding:.49rem .3rem;border-block-end:1px solid #d5e0dc;text-align:end;vertical-align:middle}th:first-child{text-align:start}thead th{font-size:.87rem;font-weight:600}tbody th{font-size:.94rem;font-weight:470}tbody tr.sel{color:#104c42;background:#def6eb}.sel th,.sel td{font-weight:700}#verified{font-weight:640;color:#18554c}
+summary{font-weight:650;min-height:38px;padding-top:.45rem}details{margin-top:.7rem}#method{padding:.3rem 0 .55rem}footer{padding:1rem 0 2.6rem;border-top:1px solid #b8cdca;font-size:.9rem}.note{font-size:.92rem}#ask{background:#dcf4ec;padding:1rem;border-radius:.6rem}
+@media(max-width:770px){.columns{display:block}.controls{grid-template-columns:1fr}.controls button{justify-self:start}header{margin:.75rem 0 1rem;padding-inline:.55rem}#tiles{gap:1px}h2{font-size:1.1rem}nav button{padding-inline:.61rem}}@media(max-width:400px){th,td{padding-inline:.19rem;font-size:.86rem}tbody th,thead th{font-size:.82rem}select{padding-inline:.3rem}#tiles{grid-template-columns:repeat(40,minmax(0,1fr))}}
+</style><style>
+body{max-width:1020px}input[type=text],textarea{cursor:text;display:block;font:inherit;width:100%;height:auto;min-height:44px;border:1px solid #6f8889;border-radius:.58rem;background:#fff;color:#102f3a;padding:.45rem .7rem;max-width:100%;font-variant-numeric:tabular-nums}
+input[type=checkbox]{width:1.28rem;height:1.28rem;flex-shrink:0;margin:.15rem 0}.agreement{display:flex;align-items:flex-start;gap:.65rem;cursor:pointer;margin-top:1rem}
+textarea{resize:vertical;min-height:6rem}label{margin-top:.7rem}.box>label:first-child{margin-top:0}.controls{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+#result{font-size:clamp(2rem,4vw,2.65rem);font-weight:730;color:#0b5b51;line-height:1.25}
+.breakdown{background:#e8f4f1;padding:.8rem;margin:1rem 0;border-radius:.5rem}.columns{grid-template-columns:1fr 1.18fr;align-items:start}
+#message{font-size:1.15rem;font-weight:650}#demo,#basis{font-size:.95rem}#section{font-size:1.04rem}#clear{background:#124d45;color:#fff}
+#answers{font-size:.94rem}#rule{font-size:.93rem}td,th{overflow-wrap:anywhere}table{table-layout:fixed}td{font-variant-numeric:tabular-nums}td:first-child,th:first-child{width:45%}table th{overflow-wrap:anywhere}
+@media(max-width:770px){.columns{display:block}}
+</style></head>
+<body><header><strong dir="ltr" lang="en">Ahmadreza Samadi</strong><nav aria-label="Language"><button type="button" lang="en" data-lang="en">English</button><button type="button" lang="fa" data-lang="fa">فارسی</button><button type="button" lang="ar" data-lang="ar">العربية</button></nav></header>
+<main><div class="kicker" data-t="study"></div><h1 data-t="title"></h1><p id="intro" data-t="intro"></p>
+<div class="box controls"><button id="sample" data-t="reset"></button><button id="close" data-t="second"></button><button id="clearcase" data-t="third"></button><button id="clear" data-t="new"></button></div>
+<div class="columns"><section class="box"><h2 id="demo" data-t="example"></h2>
+<label for="n" data-t="teams"></label><input id="n" type="text" inputmode="numeric" dir="ltr" autocomplete="off" spellcheck="false">
+<label for="p" data-t="high"></label><input id="p" type="text" inputmode="numeric" dir="ltr" autocomplete="off" spellcheck="false">
+<label for="o" data-t="counts"></label><p class="note" id="hint" data-t="help"></p>
+<textarea id="o" dir="ltr" rows="3" aria-describedby="hint" spellcheck="false" autocomplete="off"></textarea>
+<label class="agreement"><input type="checkbox" id="confirm" autocomplete="off"><span data-t="agree"></span></label>
+<p class="note" data-t="privacy"></p>
+</section>
+<section class="box"><h2 id="section" data-t="result"></h2><div role="status" aria-atomic="true"><div id="result" dir="ltr"></div><p id="message"></p></div>
+<div id="detail" hidden><table id="answers" aria-labelledby="section">
+<thead><tr><th scope="col" data-t="answer"></th><th scope="col" data-t="lower"></th><th scope="col" data-t="upper"></th></tr></thead>
+<tbody><tr class="sel"><th scope="row" data-t="exclusive"></th><td id="low"></td><td id="high"></td></tr>
+<tr><th scope="row" data-t="joint"></th><td id="lowplus"></td><td id="highplus"></td></tr>
+<tr><th scope="row" data-t="rest"></th><td id="rest"></td><td id="rest2"></td></tr></tbody></table>
+<p id="explain" class="breakdown"></p><p data-t="follow"></p></div>
+<h3 data-t="assumptions"></h3><p id="basis" data-t="basis"></p><p id="rule" data-t="rule"></p>
+</section></div></main><footer><span data-t="source"></span><span lang="en" dir="ltr">a-samadi.com · 1.0</span></footer>
+<script>
+'use strict';
+const text={"study":["Business AI · Survey calculator","هوش مصنوعی در کسب‌وکار · محاسبه‌گر پیمایش","الذكاء الاصطناعي في الأعمال · حاسبة الاستبيان"],"title":["Did most teams cite price alone?","آیا بیشتر تیم‌ها فقط هزینه را مطرح کردند؟","هل ذكرت أغلب الفرق التكلفة وحدها؟"],"intro":["Your team can select several reasons for delaying an AI pilot. Separate the number who chose high costs from the number who chose nothing else.","هر تیم برای به تعویق انداختن آزمایش هوش مصنوعی می‌تواند چند دلیل انتخاب کند. بررسی کنید از میان تیم‌هایی که به هزینهٔ بالا اشاره کردند، چند تیم ممکن است دلیل دیگری نداشته باشند.","يمكن للفريق اختيار عدة أسباب لتأجيل تجربة الذكاء الاصطناعي. افصل عدد من ذكروا ارتفاع التكلفة عن عدد من لم يختاروا أي سبب آخر."],"example":["Fictional example · 20 teams","مثال فرضی · ۲۰ تیم","مثال افتراضي · ٢٠ فريقًا"],"teams":["Teams that answered","تیم‌هایی که پاسخ دادند","الفرق التي أجابت"],"high":["Teams that selected high costs","تیم‌هایی که هزینهٔ بالا را انتخاب کردند","الفرق التي اختارت ارتفاع التكلفة"],"counts":["Totals for the other reasons","تعداد انتخاب هر دلیل دیگر","أعداد من اختاروا كل سبب آخر"],"help":["Enter one whole number per line. Include every other option, even if its count is zero. Use no thousands separators.","در هر سطر یک عدد صحیح وارد کنید. همهٔ گزینه‌های دیگر، حتی گزینه‌های با تعداد صفر را بیاورید. از جداکنندهٔ هزارگان استفاده نکنید.","أدخل عددًا صحيحًا واحدًا في كل سطر. أدرج كل الخيارات الأخرى حتى إن كان العدد صفرًا. لا تستخدم فواصل الآلاف."],"agree":["Every team answered once and chose at least one of these options. All counts refer to the same teams.","هر تیم یک بار پاسخ داده و دست‌کم یک گزینه را انتخاب کرده است. همهٔ تعدادها مربوط به همین گروه است.","أجاب كل فريق مرة واحدة واختار خيارًا واحدًا على الأقل. تتعلق الأعداد كلها بالفرق نفسها."],"reset":["Reset example","بازگشت به مثال","إعادة المثال"],"second":["Try a close call","آزمایش حالت مرزی","جرّب حالة متقاربة"],"third":["Try a clear majority","آزمایش اکثریت قطعی","جرّب أغلبية مؤكدة"],"new":["Clear for my data","پاک کردن برای ورود داده‌ها","إفراغ الحقول لإدخال بياناتي"],"result":["Cost as the only reason","هزینه به‌عنوان تنها دلیل","التكلفة وحدها"],"risk":["A majority is impossible","اکثریت ممکن نیست","الأغلبية غير ممكنة"],"yes":["A majority is certain under these assumptions","با این فرض‌ها اکثریت قطعی است","الأغلبية مؤكدة وفق هذه الافتراضات"],"maybe":["The counts leave the majority question open","اکثریت با این اعداد مشخص نیست","لا تحسم الأعداد وجود أغلبية"],"unknown":["Enter complete counts and confirm the survey design.","تعدادها را کامل کنید و شیوهٔ پیمایش را تأیید کنید.","أكمل الأعداد وأكّد طريقة إجراء الاستبيان."],"lower":["Fewest cost-only","کمترین انتخاب فقط هزینه","أقل عدد للتكلفة وحدها"],"upper":["Most cost-only","بیشترین انتخاب فقط هزینه","أكبر عدد للتكلفة وحدها"],"exclusive":["Only cost","فقط هزینه","التكلفة وحدها"],"joint":["Cost plus another reason","هزینه همراه با دلیل دیگر","التكلفة مع سبب آخر"],"rest":["Other reasons only","فقط دلایل دیگر","أسباب أخرى فقط"],"answer":["Teams","تیم‌ها","الفرق"],"explain":["The largest other option has {a} teams. At most {b} teams could be outside it. All other options together received {s} selections. They can cover at most {m} different teams.","پرتکرارترین گزینهٔ دیگر را {a} تیم برگزیدند. حداکثر {b} تیم می‌توانند بیرون از این گروه باشند. مجموع انتخاب‌های سایر گزینه‌ها {s} است. این انتخاب‌ها حداکثر به {m} تیم متفاوت تعلق دارند.","اختار {a} فريقًا الخيار الآخر الأكثر شيوعًا. يمكن أن يبقى خارجه {b} فريقًا على الأكثر. مجموع الاختيارات للأسباب الأخرى {s}، وهي تغطي {m} فريقًا على الأكثر."],"rule":["The maximum is the smaller of the cost count and the space outside the largest other group. The minimum is the number of teams left if the other selections cover as many different teams as possible. A majority means strictly more than half of all teams.","سقف، عدد کوچک‌تر از تعداد انتخاب هزینه و ظرفیت بیرون از بزرگ‌ترین گروه دیگر است. کف، تعداد تیم‌هایی است که پس از پخش سایر انتخاب‌ها میان بیشترین تعداد تیم مختلف باقی می‌ماند. اکثریت یعنی بیش از نیمی از کل تیم‌ها.","الحد الأقصى هو الأصغر بين عدد من اختاروا التكلفة وعدد الفرق خارج أكبر مجموعة أخرى. الحد الأدنى هو عدد الفرق المتبقية عند توزيع الاختيارات الأخرى على أكبر عدد ممكن من الفرق المختلفة. تعني الأغلبية أكثر من نصف جميع الفرق."],"assumptions":["When this works","شرایط استفاده","شروط الاستخدام"],"basis":["Use exact counts in one multiple-choice question that allowed several answers. Count each team once per option. Use a positive group size and up to nine digits per count. If anyone skipped the question or an option is missing, stop and check the totals.","تعدادهای دقیق را از یک پرسش با امکان انتخاب چند گزینه بردارید. هر تیم برای هر گزینه فقط یک بار شمرده شود. تعداد تیم‌ها باید مثبت و هر عدد حداکثر نه‌رقمی باشد. اگر کسی پاسخ نداده یا گزینه‌ای جا افتاده است، ابتدا تعدادها را بررسی کنید.","استخدم أعدادًا دقيقة من سؤال واحد يسمح باختيار عدة إجابات. احسب كل فريق مرة واحدة لكل خيار. يجب أن يكون عدد الفرق موجبًا وألا يتجاوز أي عدد تسعة أرقام. إذا تخلّف أحد عن الإجابة أو غاب خيار، فتحقّق من الأعداد أولًا."],"invalid":["Use whole numbers from zero to the team total. Put each other count on its own line.","عدد صحیح از صفر تا تعداد کل تیم‌ها بنویسید. هر تعداد دیگر در سطر جدا باشد.","استخدم أعدادًا صحيحة من صفر إلى مجموع الفرق. ضع كل عدد آخر في سطر منفصل."],"short":["There are fewer selections than teams. Check for skipped answers or missing options.","تعداد انتخاب‌ها از تعداد تیم‌ها کمتر است. پاسخ‌های خالی و گزینه‌های جاافتاده را بررسی کنید.","عدد الاختيارات أقل من عدد الفرق. راجع الإجابات المتروكة والخيارات الناقصة."],"follow":["Ask for the actual count of teams that marked only cost. Then ask what would still block the pilot at zero licence cost. A survey response does not predict a purchase.","تعداد واقعی تیم‌هایی را که فقط هزینه را انتخاب کردند جویا شوید. سپس بپرسید اگر حق استفاده رایگان بود، چه چیزی هنوز مانع آزمایش می‌شد. پاسخ پیمایش خرید آینده را پیش‌بینی نمی‌کند.","اطلب العدد الفعلي للفرق التي اختارت التكلفة وحدها. ثم اسأل عمّا قد يمنع التجربة لو أصبح الترخيص مجانيًا. لا تتنبأ الإجابة بالشراء."],"privacy":["Use anonymous counts only. This file works offline and does not save your inputs.","فقط تعدادهای بدون نام را وارد کنید. این فایل آفلاین کار می‌کند و اطلاعات ورودی را ذخیره نمی‌کند.","استخدم أعدادًا مجهولة الهوية فقط. يعمل الملف دون اتصال ولا يحفظ المدخلات."],"source":["Ahmadreza Samadi · Illustrative examples · Prepared with AI assistance","احمدرضا صمدی · مثال‌های فرضی · تهیه‌شده با کمک هوش مصنوعی","أحمدرضا صمدي · أمثلة افتراضية · أُعدّت بمساعدة الذكاء الاصطناعي"]},$=s=>document.getElementById(s),set=(s,v)=>$(s).textContent=v;
+let lang='en',digits;
+const t=k=>text[k][['en','fa','ar'].indexOf(lang)],fmt=n=>digits.format(n);
+function value(s){
+ const a=s.trim().replace(/[۰-۹٠-٩]/g,d=>String(d.charCodeAt(0)%16));
+ return /^[0-9]{1,9}$/.test(a)?Number(a):NaN
+}
+function show(){
+ const n=value($('n').value),p=value($('p').value),v=$('o').value.trim().split(/\r?\n/).map(value);
+ $('detail').hidden=true;set('result','');for(const k of ['low','high','lowplus','highplus','rest','rest2','explain'])set(k,'');
+ const fail=key=>{set('message',t(key));$('message').dataset.state=key};
+ if(!['n','p','o'].every(k=>$(k).value.trim()))return fail('unknown');
+ if(!Number.isInteger(n)||n<1||![p,...v].every(q=>Number.isSafeInteger(q)&&q>=0&&q<=n))return fail('invalid');
+ const a=v.reduce((r,x)=>Math.max(x,r),0),s=v.reduce((r,x)=>r+x,0);
+ if(!Number.isSafeInteger(s+p))return fail('invalid');
+ if(p+s<n)return fail('short');
+ if(!$('confirm').checked)return fail('unknown');
+ const lower=Math.max(0,n-s),upper=Math.min(p,n-a),key=2*lower>n?'yes':2*upper<=n?'risk':'maybe';
+ $('detail').hidden=false;
+ set('result',lower===upper?fmt(lower):fmt(lower)+' – '+fmt(upper));set('message',t(key));$('message').dataset.state=key;
+ for(const [k,m] of Object.entries({low:lower,high:upper,lowplus:p-lower,highplus:p-upper,rest:n-p,rest2:n-p}))set(k,fmt(m));
+ set('explain',t('explain').replace('{a}',fmt(a)).replace('{b}',fmt(n-a)).replace('{s}',fmt(s)).replace('{m}',fmt(Math.min(n,s))))
+}
+function preset(v){
+ $('n').value=v?'20':'';$('p').value=v?'12':'';$('o').value=v?v.join('\n'):'';$('demo').hidden=!v;$('confirm').checked=!!v;show()
+}
+function render(l){
+ lang=l;digits=new Intl.NumberFormat(l==='ar'?'ar-u-nu-arab':l);
+ document.documentElement.lang=l;document.documentElement.dir=l==='en'?'ltr':'rtl';document.title=t('title')+' · Ahmadreza Samadi';
+ document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));
+ document.querySelectorAll('[data-lang]').forEach(e=>e.setAttribute('aria-pressed',String(e.dataset.lang===lang)));show()
+}
+for(const k of ['n','p','o'])$(k).oninput=()=>{$('confirm').checked=false;$('demo').hidden=true;show()};
+$('confirm').onchange=show;
+$('sample').onclick=()=>preset([15,7,3]);$('close').onclick=()=>preset([9,5,3]);$('clearcase').onclick=()=>preset([4,3,2]);
+$('clear').onclick=()=>{preset(null);$('n').focus()};
+document.querySelectorAll('[data-lang]').forEach(e=>e.onclick=()=>render(e.dataset.lang));
+render('en');preset([15,7,3])
+</script></body></html>
