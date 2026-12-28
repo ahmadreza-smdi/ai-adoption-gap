@@ -38,6 +38,8 @@ Each country counts once. The Netherlands has a break in its 2025 series for sma
 
 ## Check a claim before a business decision
 
+**Could multiplying AI adoption percentages reverse a market comparison?** In real estate, the shortcut puts AI use for marketing above the EU benchmark. The direct figures put it below. [Check both reversals in 21 comparisons and try your own rates](rates/README.md) · [فارسی](rates/README.fa.md) · [العربية](rates/README.ar.md)
+
 When a team says its use of AI is growing faster than a peer’s, ask for the starting percentage and the latest percentage for each group. Then ask how many extra cases met the same quality rule and how much time was spent checking them. The first question tests the growth claim. The second requires operating records that this survey cannot provide.
 
 Small firms have 10–49 people and large firms have at least 250, counting employees and self-employed people. The surveys describe populations of firms. They cannot establish which individual firms adopted AI, why rates changed, or whether productivity or profit improved. Eurostat converted the 2025 estimates to the new 2026 industry classification. [Survey methods](https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261215-2)

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+type: dataset
+title: "Can multiplying AI adoption rates reverse a market comparison?"
+authors:
+  - family-names: Samadi
+    given-names: Ahmadreza
+    website: "https://a-samadi.com/about.html"
+date-released: 2026-12-29
+url: "https://github.com/ahmadreza-smdi/ai-adoption-gap/tree/main/rates"
+message: "Cite this analysis and credit Eurostat tables isoc_e_aitn and isoc_e_aipn separately."
+abstract: "Across three selected industries and seven uses of AI, multiplying two published shares reversed two of 21 comparisons with the EU benchmark. The study checks the effect of rounding on both orderings."

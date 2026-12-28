@@ -1,4 +1,5 @@
 # Preserve the byte digests of published packages on all platforms.
+rates/** -text
 barriers/** -text
 study/** -text
 figures/** -text
