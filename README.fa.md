@@ -2,6 +2,8 @@
 
 [احمدرضا صمدی](https://a-samadi.com/fa/about.html) · ۱۸ دسامبر ۲۰۲۶ · [متن پژوهش](https://a-samadi.com/fa/studies/ai-adoption-gap/) · [English](README.md)
 
+**آیا بیشتر شرکت‌های هم‌اندازهٔ شما از هوش مصنوعی استفاده می‌کنند؟** در بلژیک در سال ۲۰۲۶، سهم شرکت‌های متوسط ۶۷٫۲ درصد بود. این رقم برای شرکت‌های کوچک و متوسط روی‌هم ۴۸٫۸ درصد بود. [مقایسه بر اساس اندازهٔ شرکت](size/README.fa.md) · [داده‌ها](size/observations.csv) · [ابزار آفلاین](https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/firm-size-v1.0.0/Samadi-AI-Peers.html)
+
 **بازاریابی با هوش مصنوعی در کدام شرکت‌ها رایج‌تر است؟** در لهستان اگر فقط شرکت‌های کاربر هوش مصنوعی را بشماریم، پاسخ عوض می‌شود. [مقایسهٔ هفت کاربرد در اروپا](purposes/README.fa.md) · [ابزار آفلاین](https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/purposes-v1.0.0/Samadi-AI-Use.html) · [العربية](purposes/README.ar.md)
 
 **آیا هزینه تنها مانع استفاده از هوش مصنوعی بود؟** در اسپانیا، ۴۶٫۹٪ از شرکت‌هایی که استفاده از هوش مصنوعی را بررسی کرده بودند ولی به کارش نگرفتند، به هزینهٔ بالا اشاره کردند. اگر هر دو درصد به یک گروه از شرکت‌ها مربوط باشند، بیش از نیمی از کسانی که هزینه را مطرح کردند، کمبود تخصص را هم گزارش کرده‌اند. [محاسبه را ببینید](barriers/README.fa.md) · [English](barriers/README.md) · [Español](barriers/README.es.md) · [العربية](barriers/README.ar.md)

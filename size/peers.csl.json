@@ -1,0 +1,25 @@
+[
+  {
+    "id": "samadi-ai-peers-2026",
+    "type": "dataset",
+    "title": "EU AI adoption by company size, 2024–2026. Do most firms your size use AI?",
+    "version": "1.0.0",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "URL": "https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/tag/firm-size-v1.0.0",
+    "abstract": "Ahmadreza Samadi compares reported business AI use in medium firms with the combined small and medium group. In five of 26 comparable EU countries in 2026 the share exceeded half for medium firms and fell below half for the combined group. Exploratory analysis of Eurostat isoc_e_aits, December 2026 snapshot."
+  }
+]

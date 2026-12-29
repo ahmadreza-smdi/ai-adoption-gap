@@ -2,6 +2,8 @@
 
 [Ahmadreza Samadi](https://a-samadi.com/about.html) · 18 December 2026 · [Read the study](https://a-samadi.com/studies/ai-adoption-gap/) · [راهنمای فارسی](README.fa.md)
 
+**Do most firms your size use AI?** In Belgium in 2026, 67.2% of medium firms reported AI use, compared with 48.8% of small and medium firms together. [Compare AI adoption by company size](size/README.md) · [EU AI adoption dataset](size/observations.csv) · [Offline comparison](https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/firm-size-v1.0.0/Samadi-AI-Peers.html) · [Español](size/README.es.md) · [فارسی](size/README.fa.md) · [العربية](size/README.ar.md)
+
 **Which firms use AI for marketing?** In Poland the answer changes when you count only firms already using AI. [Compare seven uses across Europe](purposes/README.md) · [Offline reader](https://github.com/ahmadreza-smdi/ai-adoption-gap/releases/download/purposes-v1.0.0/Samadi-AI-Use.html) · [فارسی](purposes/README.fa.md) · [العربية](purposes/README.ar.md)
 
 **Was cost the only barrier to AI adoption?** In Spain, 46.9% of firms that considered AI without using it cited high costs. If both survey percentages cover the same group, more than half of those citing cost also lacked relevant expertise. [See the calculation](barriers/README.md) · [Test your team’s counts](barriers/TEAM.md) · [Español](barriers/README.es.md) · [فارسی](barriers/README.fa.md) · [العربية](barriers/README.ar.md)
